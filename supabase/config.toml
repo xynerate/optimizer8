@@ -1,0 +1,16 @@
+project_id = "mcpkyxmstdyxecdgftgw"
+
+[functions.optimize-nesting]
+verify_jwt = false
+
+# Supervisor functions: skip gateway JWT verification to avoid INVALID JWT with publishable key.
+# The functions still validate the user by calling auth.getUser(token) inside the handler.
+[functions.supervisor-grant-admin]
+verify_jwt = false
+
+[functions.supervisor-delete-slab]
+verify_jwt = false
+
+# Chat assistant also validates auth in-handler (auth.getUser(token)).
+[functions.chat-assistant]
+verify_jwt = false
