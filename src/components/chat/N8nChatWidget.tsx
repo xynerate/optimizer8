@@ -1,0 +1,1 @@
+export { AssistantChatWidget } from "./AssistantChatWidget";

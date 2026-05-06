@@ -1,0 +1,5 @@
+Rectangle ID,Pixel Width,Pixel Height,Parsed Dimension Label,Normalized Width,Normalized Height
+1,674,170,1000.0x300.0 mm,1.0,0.3
+2,123,294,150.0x600.0 mm,0.25,1.0
+3,91,306,200.0x800.0 mm,0.25,1.0
+4,212,255,,0.8314,1.0

@@ -1,0 +1,9 @@
+services:
+  llm-server:
+    image: ollama/ollama:latest   # or another inference image
+    container_name: llm-server
+    ports:
+      - "11434:11434"             # API port
+    volumes:
+      - ./ollama:/root/.ollama    # persist models locally
+    restart: unless-stopped

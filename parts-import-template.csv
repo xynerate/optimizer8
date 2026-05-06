@@ -1,0 +1,5 @@
+name,width_mm,length_mm,quantity,shape_type,allow_rotation,notes,l_shape_main_width_mm,l_shape_main_height_mm,l_shape_cutout_width_mm,l_shape_cutout_height_mm,l_shape_cutout_position
+Worktop A,600,1200,2,rectangle,true,Kitchen island,,,,,
+L Worktop,800,600,1,l_shape,true,L-shaped counter,,800,600,400,300,bottom-right
+Round Table Top,600,600,1,circle,true,Diameter 600mm,,,,,,
+Arc Shelf,800,400,1,arc,false,Semicircular shelf (bounding box),,,,,,

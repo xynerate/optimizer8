@@ -1,0 +1,24 @@
+---
+description: Slab optimizer setup—follow reference implementation exactly when integrating slab-optimizer-plugin
+globs: "**/nesting/**/*,**/optimizer/**/*,**/*Nesting*,**/*SlabCanvas*"
+alwaysApply: false
+---
+
+# Slab Optimizer Plugin Setup
+
+When setting up or modifying the slab optimizer in this project:
+
+1. **Read INSTALL.md** in `node_modules/slab-optimizer-plugin/INSTALL.md` (or the plugin package path). Follow it exactly.
+
+2. **Do NOT wire `updatePlacement` from the hook to the canvas.** Use a custom `handleUpdatePlacement` that:
+   - Performs collision detection with locked parts
+   - Re-packs movable parts when one is dragged (bottom-left algorithm)
+   - Calls `setPlacements` with the full updated state
+
+3. **Copy the reference components** from slab-optimizer-pro if not already present:
+   - NestingWorkspace (with handleUpdatePlacement, checkCollision, findBottomLeftPosition)
+   - SlabCanvas (drag-and-drop, pan, zoom, rotate, lock)
+   - PartsList, SlabsList
+   - nesting-types (including getPartColorByDimensions)
+
+4. **Required deps**: framer-motion, shadcn (button, card, tabs, badge, progress, slider, etc.), lucide-react, sonner.
